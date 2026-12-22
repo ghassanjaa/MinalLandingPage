@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Mina</title>
-<meta name="description" content="Mina's privacy policy. Mina does not collect, transmit, or sell any personal information. Towns are saved on your device and, if you enable it, in your own iCloud account.">
+<title>Privacy Policy: Mina</title>
+<meta name="description" content="What Mina keeps on your device, what goes to your iCloud, and what is sent to handle the Mina Plus purchase.">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="stylesheet" href="style.css">
@@ -13,133 +13,78 @@
 
 <nav class="nav">
   <div class="wrap">
-    <a class="nav-brand" href="index.html"><img src="assets/icon-180.png" alt=""> Mina</a>
-    <div class="nav-links">
-      <a href="index.html#build">How it works</a>
-      <a href="index.html#town">The town</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-    </div>
-    <a class="nav-cta" href="index.html#get">Get Mina</a>
+    <a class="brand" href="index.html"><img src="assets/icon-180.png" alt=""> Mina</a>
+    <a class="link" href="terms.html">Terms</a>
+    <a class="pill" href="https://apps.apple.com/app/id6807745586">Get Mina</a>
   </div>
 </nav>
 
-<header class="legal-hero">
-  <div class="wrap">
-    <h1>Privacy Policy</h1>
-    <p>The short version: Mina does not collect anything. Here is the long version, so you don't
-      have to take our word for it.</p>
-    <p class="legal-meta">Effective 2 September 2026 · Applies to the Mina app for iOS and iPadOS</p>
+<main class="wrap legal">
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective 22 December 2026. Applies to the Mina app for iOS and iPadOS.</p>
+
+  <div class="callout glass">
+    <p>Mina has no account, no ads and no analytics of its own, and it does not track you. Your towns stay with you.
+      To handle the one in-app purchase, Mina Plus, a little purchase and device information is sent to a service
+      called RevenueCat.</p>
   </div>
-</header>
 
-<main class="legal-body">
-  <div class="wrap">
+  <h2 id="towns">Your towns</h2>
+  <p>Towns and their small pictures are saved inside Mina on your device. If you are signed in to iCloud, Mina also
+    copies your towns to <strong>your own</strong> iCloud storage, so that your iPhone and iPad show the same ones. That
+    data is covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. We cannot read it.
+    You can switch iCloud off in your device's Settings.</p>
 
-    <div class="legal-toc">
-      <h4>On this page</h4>
-      <ol>
-        <li><a href="#summary">Summary</a></li>
-        <li><a href="#what-we-collect">What we collect</a></li>
-        <li><a href="#local-storage">Where your towns live</a></li>
-        <li><a href="#icloud">iCloud sync</a></li>
-        <li><a href="#sharing">Sharing a photo</a></li>
-        <li><a href="#permissions">Device permissions</a></li>
-        <li><a href="#third-parties">Third parties</a></li>
-        <li><a href="#children">Children's privacy</a></li>
-        <li><a href="#changes">Changes to this policy</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ol>
-    </div>
+  <h2 id="purchases">Purchases</h2>
+  <p>Mina Plus is bought through Apple. We never see your name, your card or your Apple Account.</p>
+  <p>To check what you have bought and to restore it, Mina uses <strong>RevenueCat</strong>, which processes this data
+    for us. The app contacts RevenueCat when it starts and when you buy or restore. RevenueCat receives:</p>
+  <ul>
+    <li>a random identifier that the app creates for this installation</li>
+    <li>Apple's "identifier for vendor", which is the same only across our own apps on your device</li>
+    <li>your purchase history for Mina, as recorded by the App Store (what was bought, when, and the store receipt)</li>
+    <li>technical details such as device model, iOS version, app version, language and App Store country</li>
+    <li>your IP address, as with any internet request, from which a country may be worked out</li>
+  </ul>
+  <p>We use it to unlock Mina Plus, to prevent fraud and to see how many purchases are made. It is not used for
+    advertising, not combined with data from other apps, and not sold. See
+    <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
 
-    <h2 id="summary">Summary</h2>
-    <p>Mina is a single-player building toy that works entirely on your device. It has no account,
-      no sign-in, no analytics, no advertising, and no server of its own. We — Ghassan Jaam,
-      the developer of Mina — do not receive, store, or have access to anything you build or do
-      inside the app.</p>
-    <div class="callout">
-      <p>If you never turn on iCloud, Mina never sends a single byte off your device.</p>
-    </div>
+  <h2 id="sharing">What you share</h2>
+  <p>You can share a photo, a recording of a time-lapse, a town file or a 3D model. It goes only where you choose to
+    send it, through Apple's share sheet or recording screen. We never receive it.</p>
 
-    <h2 id="what-we-collect">What we collect</h2>
-    <p>Nothing. Specifically, Mina does not:</p>
-    <ul>
-      <li>Ask you to create an account or sign in</li>
-      <li>Collect your name, email address, or any contact information</li>
-      <li>Use any analytics, crash-reporting, or advertising software development kit (SDK)</li>
-      <li>Track you across other apps or websites</li>
-      <li>Show ads</li>
-      <li>Contain any in-app purchases or payment processing</li>
-      <li>Make network requests to any server operated by us or by a third party</li>
-    </ul>
-    <p>There is no data collection questionnaire to interpret here: the app has no networking code
-      that could collect anything, beyond the iCloud sync described below, which Apple handles on
-      your behalf and which we cannot read.</p>
+  <h2 id="permissions">Device permissions</h2>
+  <p>Mina does not ask for your camera, microphone, location or contacts, and it cannot look at your photos. If you
+    choose to save a picture or a recording, iOS asks whether Mina may <strong>add</strong> it to your library. If you
+    record a time-lapse, iOS asks whether the app may record its own screen; the microphone stays off.</p>
 
-    <h2 id="local-storage">Where your towns live</h2>
-    <p>Every town you build is saved automatically as a file inside Mina's own private storage
-      area on your device (technically, the app's <code>Documents</code> directory), along with a
-      small thumbnail image of it. This data:</p>
-    <ul>
-      <li>Stays on your device unless you turn on iCloud sync (see below)</li>
-      <li>Is never transmitted to us</li>
-      <li>Is deleted if you delete the app, unless it has also been backed up by iCloud or your
-        own device backups</li>
-    </ul>
+  <h2 id="keeping">How long it is kept, and your choices</h2>
+  <p>Deleting the app removes what is stored on your device. Purchase records are kept so that your purchase can be
+    restored. You may ask us to access or delete the record held for your purchase: write to us with the order number
+    from your Apple receipt, and we will find it where we can. Deleting it does not refund the purchase; refunds are
+    handled by Apple.</p>
 
-    <h2 id="icloud">iCloud sync</h2>
-    <p>If you're signed in to iCloud on your device, Mina can mirror your towns between your
-      iPhone and your iPad using Apple's <strong>iCloud Key-Value Store</strong> — a small,
-      private data container tied to your own iCloud account.</p>
-    <ul>
-      <li>This data is stored in <strong>your</strong> iCloud account, governed by
-        <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's own privacy policy</a>,
-        not ours.</li>
-      <li>We — the developer — have no access to it. It is not readable by us, and it never
-        passes through any server we operate.</li>
-      <li>You can turn iCloud off at any time in your device's Settings, and Mina will keep
-        working entirely offline.</li>
-    </ul>
+  <h2 id="children">Children</h2>
+  <p>Mina is rated 4+. It asks for no name, email address or other contact details from anyone. Purchases go through
+    Apple, where a family can require a parent's approval with Ask to Buy.</p>
 
-    <h2 id="sharing">Sharing a photo</h2>
-    <p>Mina's camera button lets you share a snapshot of your town using Apple's standard share
-      sheet. This hands the image to whichever destination you choose — Messages, Mail, Photos,
-      or any other app you pick. We are not involved in that step and never see the image.</p>
+  <h2 id="site">This website</h2>
+  <p>These pages set no cookies and run no analytics. They are hosted on GitHub Pages, which may log visitors' IP
+    addresses under
+    <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
 
-    <h2 id="permissions">Device permissions</h2>
-    <p>Mina does not request access to your camera, microphone, location, contacts, or photo
-      library. There is nothing to grant or revoke in Settings on Mina's behalf beyond the
-      optional iCloud toggle described above.</p>
+  <h2 id="changes">Changes</h2>
+  <p>If what Mina does with data changes, this page changes with it, along with the date at the top.</p>
 
-    <h2 id="third-parties">Third parties</h2>
-    <p>Mina does not integrate any third-party analytics, advertising, or data-processing
-      services. The only outside party involved at all is Apple, through iCloud (optional) and
-      through the App Store itself (purchases, downloads, and update delivery, which Apple
-      handles under its own privacy policy).</p>
-
-    <h2 id="children">Children's privacy</h2>
-    <p>Mina is rated 4+ and does not knowingly collect personal information from anyone,
-      including children. Since the app collects no personal information from any user, it does
-      not collect personal information from children either.</p>
-
-    <h2 id="changes">Changes to this policy</h2>
-    <p>If this policy ever changes — for example, if a future version of Mina adds a feature that
-      does involve data collection — this page will be updated and the "Effective" date at the
-      top will change. Significant changes will also be noted in the app's release notes.</p>
-
-    <h2 id="contact">Contact</h2>
-    <p>Questions about this policy or about Mina generally can go to
-      <a href="mailto:gassanjaam@gmail.com">gassanjaam@gmail.com</a>.</p>
-
-  </div>
+  <h2 id="contact">Contact</h2>
+  <p>Ghassan Jaam, developer of Mina: <a href="mailto:gassanjaam@gmail.com">gassanjaam@gmail.com</a></p>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0">
-      <span>© 2026 Ghassan Jaam.</span>
-      <span><a href="index.html">Back to Mina</a> · <a href="terms.html">Terms of Use</a></span>
-    </div>
+    <span>© 2026 Ghassan Jaam.</span>
+    <span><a href="index.html">Back to Mina</a><a href="terms.html">Terms of Use</a></span>
   </div>
 </footer>
 

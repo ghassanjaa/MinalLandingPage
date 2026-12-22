@@ -6,8 +6,8 @@ iPhone and iPad. Plain HTML/CSS, no build step.
 - `index.html` — landing page
 - `privacy.html` — Privacy Policy (App Store Connect "Privacy Policy URL")
 - `terms.html` — Terms of Use
-- `style.css` — shared stylesheet, palette pulled from the app's own `Palette.swift`
-- `assets/` — app icon at a few sizes, used for the hero art, nav mark and favicon
+- `style.css` — shared stylesheet, in the app's own colours (`Brand`, `Gold`, `Glass` in `HomeView.swift`)
+- `assets/` — app icon, launch picture, app screenshots and style pictures
 
 ## Serving locally
 
@@ -28,6 +28,6 @@ Once enabled, the three URLs to put into App Store Connect are:
 
 ## Updating
 
-The App Store Connect fields (name, keywords, description) and the ASO reasoning behind them
-live in `APP_STORE.md` in the main TownScaper/Mina app repo, not here. This repo is presentation
-only — if a feature listed here changes in the app, update the matching copy in both places.
+The App Store text lives in the app repo under `AppStore/<version>/`. If a feature listed here changes in the app,
+update the matching copy. If what the app sends off the device changes, update `privacy.html` and the App Privacy
+answers in App Store Connect together.
